@@ -15,17 +15,17 @@
 - Sold through the official website; BuyGoods is the retailer
 
 ## Main pages
-- [Home](https://oraglowpro.vercel.app/): overview and product information
-- [Benefits](https://oraglowpro.vercel.app/#benefits)
-- [How It Works](https://oraglowpro.vercel.app/#how-it-works)
-- [Ingredients](https://oraglowpro.vercel.app/#ingredients)
-- [Comparison](https://oraglowpro.vercel.app/#comparison)
-- [Pricing](https://oraglowpro.vercel.app/#pricing)
-- [FAQ](https://oraglowpro.vercel.app/#faqs)
-- [Sources](https://oraglowpro.vercel.app/#sources): educational resources
-- [Privacy Policy](https://oraglowpro.vercel.app/privacy-policy/)
-- [Terms of Use](https://oraglowpro.vercel.app/terms-of-use/)
-- [FDA Disclaimer](https://oraglowpro.vercel.app/fda-disclaimer/)
-- [Affiliate Disclosure](https://oraglowpro.vercel.app/affiliate-disclosure/)
-- [Shipping Policy](https://oraglowpro.vercel.app/shipping-policy/)
-- [Refund Policy](https://oraglowpro.vercel.app/refund-policy/)
+- [Home](https://oraglowproo.vercel.app/): overview and product information
+- [Benefits](https://oraglowproo.vercel.app/#benefits)
+- [How It Works](https://oraglowproo.vercel.app/#how-it-works)
+- [Ingredients](https://oraglowproo.vercel.app/#ingredients)
+- [Comparison](https://oraglowproo.vercel.app/#comparison)
+- [Pricing](https://oraglowproo.vercel.app/#pricing)
+- [FAQ](https://oraglowproo.vercel.app/#faqs)
+- [Sources](https://oraglowproo.vercel.app/#sources): educational resources
+- [Privacy Policy](https://oraglowproo.vercel.app/privacy-policy/)
+- [Terms of Use](https://oraglowproo.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://oraglowproo.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://oraglowproo.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://oraglowproo.vercel.app/shipping-policy/)
+- [Refund Policy](https://oraglowproo.vercel.app/refund-policy/)
