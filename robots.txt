@@ -23,4 +23,4 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://oraglowpro.vercel.app/sitemap.xml
+Sitemap: https://oraglowproo.vercel.app/sitemap.xml
